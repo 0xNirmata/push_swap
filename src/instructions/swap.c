@@ -16,8 +16,7 @@ void	sa(t_stack	**stack)
 
 void	sb(t_stack	**stack)
 {
-	if (!(*stack)->value)
-		return ;
+	sa(stack);
 }
 
 void	ss(t_stack **stackA, t_stack **stackB)
