@@ -1,19 +1,27 @@
 #include "push_swap.h"
 
-void	swap_a(t_stack	**stack)
+void	sa(t_stack	**stack)
+{
+	t_stack	*first_pos;
+	t_stack	*second_pos;
+
+	if (!(*stack)->value || !(*stack)->next)
+		return ;
+	first_pos = *stack;
+	second_pos = (*stack)->next;
+	first_pos->next = second_pos->next;
+	second_pos->next = first_pos;
+	*stack = second_pos;
+}
+
+void	sb(t_stack	**stack)
 {
 	if (!(*stack)->value)
 		return ;
 }
 
-void	swap_b(t_stack	**stack)
+void	ss(t_stack **stackA, t_stack **stackB)
 {
-	if (!(*stack)->value)
-		return ;
-}
-
-void	super_swap(t_stack *stack)
-{
-	swap_a(stack);
-	swap_b(stack);
+	sa(stackA);
+	sb(stackB);
 }
