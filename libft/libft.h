@@ -39,6 +39,7 @@ char	*ft_itoa(int n);
 size_t	ft_strlen(const char *s);
 char	*ft_strdup(const char *s);
 int		ft_atoi(const char *nptr);
+long	ft_atol(const char *nptr);
 char	*ft_strchr(const char *s, int c);
 char	*ft_strrchr(const char *s, int c);
 char	**ft_split(char const *s, char c);
