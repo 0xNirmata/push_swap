@@ -13,7 +13,4 @@ int	sorted(t_stack *a)
 	return (1);
 }
 
-void	sort_three(t_stack **a)
-{
-	
-}
+void	sort_three(t_stack **a);
