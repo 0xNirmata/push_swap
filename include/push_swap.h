@@ -33,5 +33,9 @@ int		push_swap(void);
 /* Stack */
 void	init_stack(t_stack **a, char **av);
 int		error_syntax(char *str);
+int		error_duplicate(t_stack *a, int n);
+void	free_errors(t_stack **a);
+int		sorted(t_stack *a);
+t_stack	*find_last_node(t_stack *head);
 
 #endif

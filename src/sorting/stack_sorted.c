@@ -1,0 +1,14 @@
+#include "push_swap.h"
+
+int	sorted(t_stack *a)
+{
+	if (!a)
+		return (1);
+	while (a->next)
+	{
+		if (a->value > a->next->value)
+			return (0);
+		a = a->next;
+	}
+	return (1);
+}
