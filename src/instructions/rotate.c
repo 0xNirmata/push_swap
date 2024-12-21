@@ -1,9 +1,6 @@
 #include "push_swap.h"
 
-void	rotate(t_stack **head)
-{
-	
-}
+void	rotate(t_stack **head);
 
 void	ra(t_stack **a, int print)
 {
