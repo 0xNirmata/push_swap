@@ -1,23 +1,40 @@
 #include "push_swap.h"
 
-void	free_stack(t_stack	**a)
+int	stack_len(t_stack *head)
+{
+	int		count;
+
+	if (!head)
+		return (0);
+	if (head->next == NULL)
+		return (1);
+	count = 1;
+	while (head->next != NULL)
+	{
+		count++;
+		head = head->next;
+	}
+	return (count);
+}
+
+void	free_stack(t_stack	**head)
 {
 	t_stack	*tmp;
 
-	if (!a)
+	if (!head)
 		return ;
-	while (*a)
+	while (*head)
 	{
-		tmp = (*a)->next;
-		free(*a);
-		*a = tmp;
+		tmp = (*head)->next;
+		free(*head);
+		*head = tmp;
 	}
-	*a = NULL;
+	*head = NULL;
 }
 
-void	free_errors(t_stack **a)
+void	free_errors(t_stack **head)
 {
-	free_stack(a);
+	free_stack(head);
 	ft_printf(RED"Error\n"RESET);
 	exit(EXIT_FAILURE);
 }

@@ -27,15 +27,24 @@ typedef struct s_stack
 	struct s_stack	*next;
 }	t_stack;
 
-/* MAIN */
+/* Main */
 int		push_swap(void);
 
+/* Instructions */
+void	sa(t_stack **a, int print);
+void	sb(t_stack **b, int print);
+void	ss(t_stack **a, t_stack **b, int print);
+
 /* Stack */
-void	init_stack(t_stack **a, char **av);
-int		error_syntax(char *str);
-int		error_duplicate(t_stack *a, int n);
-void	free_errors(t_stack **a);
-int		sorted(t_stack *a);
+void	init_stack(t_stack **head, char **av);
 t_stack	*find_last_node(t_stack *head);
+int		stack_len(t_stack *head);
+int		error_syntax(char *str);
+int		error_duplicate(t_stack *head, int n);
+void	free_errors(t_stack **head);
+void	free_stack(t_stack	**head);
+
+/* Sorting */
+int		sorted(t_stack *head);
 
 #endif

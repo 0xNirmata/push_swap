@@ -1,9 +1,22 @@
 #include "push_swap.h"
 
-void	swap(t_stack **stack)
+static void	swap(t_stack **stack)
 {
-	t_stack	*head;
-	t_stack	*tmp;
+	t_stack	*fnode;
+	t_stack	*snode;
+
+	if (!(*stack) || !((*stack)->next))
+		return ;
+	fnode = *stack;
+	snode = (*stack)->next;
+	if (snode->next != NULL)
+		fnode->next = snode->next;
+	else
+		fnode->next = NULL;
+	fnode->previous = snode;
+	snode->previous = NULL;
+	snode->next = fnode;
+	*stack = snode;
 }
 
 void	sa(t_stack **a, int print)

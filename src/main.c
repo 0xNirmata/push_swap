@@ -1,5 +1,13 @@
 #include "push_swap.h"
 
+void	print_stack(t_stack *a)
+{
+	if (a == NULL)
+		return ;
+	ft_printf("Stack value: %d\n", a->value);
+	print_stack(a->next);
+}
+
 int	main(int ac, char **av)
 {
 	t_stack	*a;
@@ -18,9 +26,10 @@ int	main(int ac, char **av)
 			sa(&a, 1);
 		else if (stack_len(a) == 3)
 			sort_three(&a);
-		else
-			turk_algorithm(&a, &b);
+		/*else
+			turk_algorithm(&a, &b);*/
 	}
+	print_stack(a);
 	free_stack(&a);
 	return (0);
 }
