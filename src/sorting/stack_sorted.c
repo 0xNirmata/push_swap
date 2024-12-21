@@ -13,4 +13,15 @@ int	sorted(t_stack *a)
 	return (1);
 }
 
-void	sort_three(t_stack **a);
+void	sort_three(t_stack **a)
+{
+	t_stack	*biggest;
+
+	biggest = find_biggest(*a);
+	if (biggest == *a)
+		ra(a, 1);
+	else if ((*a)->next == biggest)
+		rra(a, 1);
+	if ((*a) > (*a)->next)
+		sa(a, 1);
+}
