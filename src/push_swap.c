@@ -19,7 +19,9 @@ int	push_swap(int ac, char **av)
 		return (1);
 	if (ac == 2)
 		av = ft_split(av[1], ' ');
-	init_stack(&a, av + 1);
+	init_stack(&a, av);
+	ra(&a, 1);
+	sa(&a, 1);
 	/*if (!sorted(a))
 	{
 		if (stack_len(a) == 2)

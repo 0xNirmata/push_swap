@@ -39,6 +39,10 @@ void	ra(t_stack **a, int print);
 void	rb(t_stack **b, int print);
 void	rr(t_stack **a, t_stack **b, int print);
 
+void	rra(t_stack **a, int print);
+void	rrb(t_stack **b, int print);
+void	rrr(t_stack **a, t_stack **b, int print);
+
 /* Stack */
 void	init_stack(t_stack **head, char **av);
 t_stack	*find_last_node(t_stack *head);
