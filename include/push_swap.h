@@ -58,6 +58,7 @@ void	free_stack(t_stack	**head);
 /* Sorting */
 int		sorted(t_stack *head);
 void	sort_three(t_stack **a);
+void	turk_algorithm(t_stack **a, t_stack **b);
 t_stack	*find_biggest(t_stack *head);
 
 #endif

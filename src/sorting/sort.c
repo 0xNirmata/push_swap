@@ -25,5 +25,3 @@ void	sort_three(t_stack **a)
 	if ((*a)->value > (*a)->next->value)
 		sa(a, 1);
 }
-
-void	turk_algorithm(t_stack **a, t_stack **b);
