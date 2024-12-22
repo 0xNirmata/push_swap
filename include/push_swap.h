@@ -28,12 +28,16 @@ typedef struct s_stack
 }	t_stack;
 
 /* Main */
-int		push_swap(void);
+int		push_swap(int ac, char **av);
 
 /* Instructions */
 void	sa(t_stack **a, int print);
 void	sb(t_stack **b, int print);
 void	ss(t_stack **a, t_stack **b, int print);
+
+void	ra(t_stack **a, int print);
+void	rb(t_stack **b, int print);
+void	rr(t_stack **a, t_stack **b, int print);
 
 /* Stack */
 void	init_stack(t_stack **head, char **av);

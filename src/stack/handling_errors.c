@@ -23,6 +23,7 @@ int	error_syntax(char *str)
 	if ((str[i] == '-' || str[i] == '+') && \
 	!(str[i + 1] >= '0' && str[i + 1] <= '9'))
 		return (1);
+	i = 1;
 	while (str[i])
 	{
 		if (str[i] < '0' || str[i] > '9')
