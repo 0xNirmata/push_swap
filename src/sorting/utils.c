@@ -6,7 +6,7 @@ t_stack	*find_biggest(t_stack *head)
 	t_stack	*biggest;
 
 	if (!head)
-		return ;
+		return (NULL);
 	max_value = INT_MIN;
 	while (head)
 	{
