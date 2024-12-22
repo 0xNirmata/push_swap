@@ -18,8 +18,8 @@ void	check_and_sort(t_stack **a, t_stack **b, char **av)
 			sa(a, 1);
 		else if (stack_len(*a) == 3)
 			sort_three(a);
-		/*else
-			turk_algorithm(&a, &b);*/
+		else
+			turk_algorithm(&a, &b);
 	}
 	print_stack(*a);
 	free_stack(a);
