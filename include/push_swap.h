@@ -20,7 +20,7 @@ typedef struct s_stack
 	int				value;
 	int				index;
 	int				push_cost;
-	int				bigger_median;
+	int				is_above_median;
 	int				cheapest;
 	struct s_stack	*target_node;
 	struct s_stack	*previous;

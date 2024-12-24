@@ -20,7 +20,7 @@ static void	check_and_sort(t_stack **a, t_stack **b, char **av)
 		else if (stack_len(*a) == 3)
 			sort_three(a);
 		else
-			turk_algorithm(&a, &b);
+			turk_algorithm(a, b);
 	}
 }
 
