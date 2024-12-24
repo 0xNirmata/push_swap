@@ -1,5 +1,18 @@
 #include "push_swap.h"
 
+size_t	get_stack_len(t_stack *stack)
+{
+	size_t	count;
+
+	count = 0;
+	while (stack)
+	{
+		count++;
+		stack = stack->next;
+	}
+	return (count);
+}
+
 t_stack	*find_biggest(t_stack *head)
 {
 	int		max_value;
