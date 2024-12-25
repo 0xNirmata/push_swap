@@ -1,5 +1,25 @@
 #include "push_swap.h"
 
+t_stack	*get_smallest(t_stack *head)
+{
+	long	min;
+	t_stack	*target;
+
+	if (!head)
+		return ;
+	min = LONG_MAX;
+	while (current)
+	{
+		if (head->value < min)
+		{
+			target = head;
+			min = head->value;
+		}
+		head = head->next;
+	}
+	return (target);
+}
+
 size_t	get_stack_len(t_stack *stack)
 {
 	size_t	count;

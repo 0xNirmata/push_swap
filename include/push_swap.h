@@ -60,6 +60,7 @@ int		sorted(t_stack *head);
 void	sort_three(t_stack **a);
 void	turk_algorithm(t_stack **a, t_stack **b);
 t_stack	*find_biggest(t_stack *head);
+t_stack	*get_smallest(t_stack *head);
 size_t	get_stack_len(t_stack *stack);
 
 #endif

@@ -1,5 +1,32 @@
 #include "push_swap.h"
 
+static void	set_target(t_stack *a, t_stack *b)
+{
+	t_stack	*current;
+	t_stack	*target;
+	long	match;
+
+	while (b)
+	{
+		current = a;
+		match = LONG_MAX;
+		while (current)
+		{
+			if (current->value > b->value && current->value < match)
+			{
+				b->target_node = current;
+				match = current->value;
+			}
+			current = current->next;
+		}
+		if (match == LONG_MAX)
+			b->target_node = get_smallest(a);
+		else
+			b->target_node = target;
+		b = b->next;
+	}
+}
+
 static void	set_mediane(t_stack **head)
 {
 	size_t	stack_len;
