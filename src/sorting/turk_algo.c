@@ -1,5 +1,10 @@
 #include "push_swap.h"
 
+static void set_cost(t_stack *a, t_stack *b)
+{
+	
+}
+
 static void	set_target(t_stack *a, t_stack *b)
 {
 	t_stack	*current;

@@ -2,8 +2,9 @@
 
 static void	append(t_stack **a, int n)
 {
-	t_stack	*last_node;
-	t_stack	*new_node;
+	t_stack		*last_node;
+	t_stack		*new_node;
+	static int	index = 0;
 
 	if (!a)
 		return ;
@@ -24,6 +25,7 @@ static void	append(t_stack **a, int n)
 		last_node->next = new_node;
 		new_node->previous = last_node;
 	}
+	i++;
 }
 
 void	init_stack(t_stack **a, char **av)
