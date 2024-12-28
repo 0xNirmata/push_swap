@@ -4,7 +4,7 @@ static void	push(t_stack **receiver, t_stack **sender)
 {
 	t_stack	*tmp;
 
-	if (!sender || !*sender)
+	if (*sender == NULL)
 		return ;
 	tmp = *sender;
 	*sender = tmp->next;
@@ -17,16 +17,16 @@ static void	push(t_stack **receiver, t_stack **sender)
 	*receiver = tmp;
 }
 
-void	pa(t_stack **a, t_stack **b, bool flag)
+void	pa(t_stack **a, t_stack **b, int print)
 {
 	push(a, b);
-	if (flag)
+	if (print)
 		ft_printf("pa\n");
 }
 
-void	pb(t_stack **b, t_stack **a, bool flag)
+void	pb(t_stack **a, t_stack **b, int print)
 {
 	push(b, a);
-	if (flag)
+	if (print)
 		ft_printf("pb\n");
 }

@@ -1,38 +1,50 @@
 #include "push_swap.h"
 
-bool	sorted(t_stack *head)
-{
-	if (!head)
-		return (true);
-	while (head->next)
-	{
-		if (head->value > head->next->value)
-			return (false);
-		head = head->next;
-	}
-	return (true);
-}
-
 int	stack_len(t_stack *head)
 {
-	size_t	i;
+	int		count;
 
-	i = 0;
 	if (!head)
 		return (0);
-	while (head)
+	if (head->next == NULL)
+		return (1);
+	count = 1;
+	while (head->next != NULL)
 	{
-		i++;
+		count++;
 		head = head->next;
 	}
-	return (i);
+	return (count);
+}
+
+void	free_stack(t_stack	**head)
+{
+	t_stack	*tmp;
+
+	if (!head)
+		return ;
+	while (*head)
+	{
+		tmp = (*head)->next;
+		free(*head);
+		*head = tmp;
+	}
+	*head = NULL;
+}
+
+void	free_errors(t_stack **head)
+{
+	free_stack(head);
+	ft_printf(RED"Error\n"RESET);
+	exit(EXIT_FAILURE);
 }
 
 t_stack	*find_last_node(t_stack *head)
 {
-	if (!head)
-		return (NULL);
-	while (head->next)
-		head = head->next;
-	return (head);
+	t_stack	*current;
+
+	current = head;
+	while (current->next != NULL)
+		current = current->next;
+	return (current);
 }
