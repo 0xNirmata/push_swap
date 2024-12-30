@@ -1,15 +1,5 @@
 #include "push_swap.h"
 
-void	print_stack(t_stack	*head)
-{
-	while (head)
-	{
-		ft_printf("%d ", head->value);
-		head = head->next;
-	}
-	ft_printf("\n");
-}
-
 int	main(int ac, char **av)
 {
 	t_stack	*a;
