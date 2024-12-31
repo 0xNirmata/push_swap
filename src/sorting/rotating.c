@@ -18,6 +18,7 @@ void	double_rrotate(t_stack **a, t_stack **b, t_stack *cnode)
 
 void	end_rotate(t_stack **head, t_stack *node, char flag)
 {
+	set_median(*head);
 	while (*head != node)
 	{
 		if (flag == 'a')
