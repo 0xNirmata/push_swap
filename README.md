@@ -4,8 +4,6 @@ English | [Français](README.fr.md)
 
 A C program that sorts a list of integers using two stacks and a fixed set of stack operations, and prints the operations it used.
 
-<!-- TODO(owner): add a diagram of one sorting step (stacks a and b, the chosen element, its target, the rotations) or a terminal recording of a run -->
-
 ## Context
 
 This is a project from the 42 school curriculum. The sorter is in `src/`, and the repository includes its own utility library in `libft/`.

@@ -4,8 +4,6 @@
 
 Un programme en C qui trie une liste d'entiers à l'aide de deux piles et d'un jeu fixe d'opérations, et qui affiche les opérations utilisées.
 
-<!-- TODO(owner): ajouter un schéma d'une étape de tri (piles a et b, élément choisi, sa cible, les rotations) ou un enregistrement d'une exécution dans le terminal -->
-
 ## Contexte
 
 C'est un projet du cursus de l'école 42. Le tri est dans `src/`, et le dépôt contient sa propre bibliothèque utilitaire dans `libft/`.
